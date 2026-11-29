@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,306 · **Forks**: 366 · **Open issues**: 356 · **Contributors**: 59
+- **Stars**: 3,308 · **Forks**: 367 · **Open issues**: 356 · **Contributors**: 59
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 27 | 1 | 0 | 0 | 32 |
-| last60d | 2026-09-29 | 1 | 37 | 1 | 3 | 0 | 46 |
-| 90d | 2026-08-30 | 3 | 43 | 1 | 5 | 0 | 58 |
-| last180d | 2026-06-01 | 5 | 88 | 1 | 25 | 0 | 139 |
-| 360d | 2025-12-03 | 6 | 93 | 1 | 39 | 0 | 149 |
-| last720d | 2024-12-08 | 16 | 114 | 1 | 93 | 1 | 268 |
+| 30d | 2026-10-30 | 1 | 27 | 1 | 0 | 0 | 32 |
+| last60d | 2026-09-30 | 1 | 36 | 1 | 3 | 0 | 46 |
+| 90d | 2026-08-31 | 2 | 43 | 1 | 5 | 0 | 58 |
+| last180d | 2026-06-02 | 5 | 88 | 1 | 25 | 0 | 139 |
+| 360d | 2025-12-04 | 6 | 93 | 1 | 39 | 0 | 149 |
+| last720d | 2024-12-09 | 16 | 114 | 1 | 93 | 1 | 268 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for tgpt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:03:59Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:40:20Z._
