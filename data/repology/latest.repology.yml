@@ -1,3 +1,46 @@
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: tgpt
+  binname: tgpt
+  visiblename: tgpt
+  version: 2.15.0
+  origversion: 2.15.0-1
+  status: outdated
+  summary: AI Chatbots in terminal without needing API keys
+  licenses:
+    - GPL-3.0-or-later
+- repo: termux
+  srcname: tgpt
+  binname: tgpt
+  visiblename: tgpt
+  version: 2.16.0
+  origversion: null
+  status: newest
+  summary: AI Chatbots in terminal without needing API keys
+  maintainers:
+    - termux@github
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: tgpt
+  binname: tgpt
+  visiblename: tgpt
+  version: 2.15.0
+  origversion: 2.15.0-1
+  status: outdated
+  summary: AI Chatbots in terminal without needing API keys
+  licenses:
+    - GPL-3.0-or-later
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: tgpt
+  binname: tgpt
+  visiblename: tgpt
+  version: 2.15.0
+  origversion: 2.15.0-1
+  status: outdated
+  summary: AI Chatbots in terminal without needing API keys
+  licenses:
+    - GPL-3.0-or-later
 - repo: alt_p11
   srcname: tgpt
   binnames:
@@ -86,39 +129,6 @@
   origversion: null
   status: rolling
   summary: AI Chatbots in terminal without needing API keys
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: tgpt
-  binname: tgpt
-  visiblename: tgpt
-  version: 2.15.0
-  origversion: 2.15.0-1
-  status: outdated
-  summary: AI Chatbots in terminal without needing API keys
-  licenses:
-    - GPL-3.0-or-later
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: tgpt
-  binname: tgpt
-  visiblename: tgpt
-  version: 2.15.0
-  origversion: 2.15.0-1
-  status: outdated
-  summary: AI Chatbots in terminal without needing API keys
-  licenses:
-    - GPL-3.0-or-later
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: tgpt
-  binname: tgpt
-  visiblename: tgpt
-  version: 2.15.0
-  origversion: 2.15.0-1
-  status: outdated
-  summary: AI Chatbots in terminal without needing API keys
-  licenses:
-    - GPL-3.0-or-later
 - repo: nix_stable_24_05
   srcname: tgpt
   visiblename: tgpt
@@ -193,17 +203,6 @@
   origversion: 2.7.3-1
   status: outdated
   summary: AI chatbots in terminal without needing API keys
-- repo: parabola
-  subrepo: extra
-  srcname: tgpt
-  binname: tgpt
-  visiblename: tgpt
-  version: 2.15.0
-  origversion: 2.15.0-1
-  status: outdated
-  summary: AI Chatbots in terminal without needing API keys
-  licenses:
-    - GPL-3.0-or-later
 - repo: slackbuilds
   srcname: network/tgpt
   visiblename: network/tgpt
@@ -214,13 +213,3 @@
     - eurodrigolira@gmail.com
   categories:
     - network
-- repo: termux
-  srcname: tgpt
-  binname: tgpt
-  visiblename: tgpt
-  version: 2.16.0
-  origversion: null
-  status: newest
-  summary: AI Chatbots in terminal without needing API keys
-  maintainers:
-    - termux@github
