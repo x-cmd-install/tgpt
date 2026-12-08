@@ -14,11 +14,11 @@ x install tgpt
 
 ## Code insight
 
-Total: **16,460** lines of code across **102** files in the top 5 languages.
+Total: **16,548** lines of code across **102** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 16,213 | 450 | 2,396 | 97 |
+| Go | 16,301 | 453 | 2,402 | 97 |
 | PowerShell | 96 | 29 | 19 | 1 |
 | Sh | 51 | 7 | 4 | 1 |
 | Bash | 47 | 8 | 14 | 1 |
@@ -41,63 +41,63 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.16.0` (2026-11-12)
-- **Last commit**: 2026-12-05
+- **Latest**: `v2.17.0` (2026-12-06)
+- **Last commit**: 2026-12-06
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 3,308 · **Forks**: 370 · **Open issues**: 356 · **Contributors**: 62
+- **Stars**: 3,309 · **Forks**: 370 · **Open issues**: 356 · **Contributors**: 62
 
 ## Totals (cumulative)
 
-- **Releases**: 88 · **Merged PRs**: 171 · **Open PRs**: 2 · **Closed issues**: 354 · **Open issues**: 2 · **Commits**: 698
+- **Releases**: 89 · **Merged PRs**: 173 · **Open PRs**: 1 · **Closed issues**: 355 · **Open issues**: 1 · **Commits**: 703
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 27 | 2 | 0 | 0 | 20 |
-| last60d | 2026-10-07 | 1 | 41 | 2 | 1 | 0 | 49 |
-| 90d | 2026-09-07 | 2 | 50 | 2 | 5 | 0 | 65 |
-| last180d | 2026-06-09 | 5 | 95 | 2 | 25 | 0 | 145 |
-| 360d | 2025-12-11 | 6 | 100 | 2 | 39 | 0 | 156 |
-| last720d | 2024-12-16 | 16 | 121 | 2 | 90 | 1 | 275 |
+| 30d | 2026-11-08 | 2 | 26 | 1 | 0 | 0 | 25 |
+| last60d | 2026-10-09 | 2 | 43 | 1 | 1 | 0 | 54 |
+| 90d | 2026-09-09 | 3 | 52 | 1 | 5 | 0 | 70 |
+| last180d | 2026-06-11 | 6 | 97 | 1 | 25 | 0 | 150 |
+| 360d | 2025-12-13 | 7 | 102 | 1 | 39 | 0 | 161 |
+| last720d | 2024-12-18 | 17 | 123 | 1 | 91 | 0 | 280 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [tgpt-amd64.exe](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-amd64.exe) | 16.0 MiB | `other` |
-| [tgpt-arm64.exe](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-arm64.exe) | 14.8 MiB | `other` |
-| [tgpt-freebsd-amd64](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-freebsd-amd64) | 15.4 MiB | `other` |
-| [tgpt-freebsd-arm](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-freebsd-arm) | 14.6 MiB | `other` |
-| [tgpt-freebsd-arm-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-freebsd-arm-softfloat) | 14.6 MiB | `other` |
-| [tgpt-freebsd-arm64](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-freebsd-arm64) | 14.4 MiB | `other` |
-| [tgpt-freebsd-i386](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-freebsd-i386) | 14.4 MiB | `other` |
-| [tgpt-freebsd-i386-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-freebsd-i386-softfloat) | 14.4 MiB | `other` |
-| [tgpt-i386-softfloat.exe](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-i386-softfloat.exe) | 15.1 MiB | `other` |
-| [tgpt-i386.exe](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-i386.exe) | 15.1 MiB | `other` |
-| [tgpt-linux-amd64](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-linux-amd64) | 15.6 MiB | `native/linux/x64` |
-| [tgpt-linux-arm](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-linux-arm) | 14.8 MiB | `native/linux/arm` |
-| [tgpt-linux-arm-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-linux-arm-softfloat) | 14.9 MiB | `native/linux/arm` |
-| [tgpt-linux-arm64](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-linux-arm64) | 14.7 MiB | `native/linux/arm64` |
-| [tgpt-linux-i386](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-linux-i386) | 14.7 MiB | `native/linux/x86` |
-| [tgpt-linux-i386-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-linux-i386-softfloat) | 14.7 MiB | `native/linux/x86` |
-| [tgpt-mac-amd64](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-mac-amd64) | 16.1 MiB | `other` |
-| [tgpt-mac-arm64](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-mac-arm64) | 15.2 MiB | `other` |
-| [tgpt-netbsd-amd64](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-netbsd-amd64) | 15.4 MiB | `other` |
-| [tgpt-netbsd-arm](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-netbsd-arm) | 14.5 MiB | `other` |
-| [tgpt-netbsd-arm-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-netbsd-arm-softfloat) | 14.6 MiB | `other` |
-| [tgpt-netbsd-arm64](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-netbsd-arm64) | 14.4 MiB | `other` |
-| [tgpt-netbsd-i386](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-netbsd-i386) | 14.4 MiB | `other` |
-| [tgpt-netbsd-i386-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-netbsd-i386-softfloat) | 14.4 MiB | `other` |
-| [tgpt-openbsd-amd64](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-openbsd-amd64) | 15.4 MiB | `other` |
-| [tgpt-openbsd-arm](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-openbsd-arm) | 14.6 MiB | `other` |
-| [tgpt-openbsd-arm-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-openbsd-arm-softfloat) | 14.7 MiB | `other` |
-| [tgpt-openbsd-arm64](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-openbsd-arm64) | 14.4 MiB | `other` |
-| [tgpt-openbsd-i386](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-openbsd-i386) | 14.4 MiB | `other` |
-| [tgpt-openbsd-i386-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.16.0/tgpt-openbsd-i386-softfloat) | 14.5 MiB | `other` |
+| [tgpt-amd64.exe](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-amd64.exe) | 17.5 MiB | `other` |
+| [tgpt-arm64.exe](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-arm64.exe) | 16.1 MiB | `other` |
+| [tgpt-freebsd-amd64](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-freebsd-amd64) | 16.8 MiB | `other` |
+| [tgpt-freebsd-arm](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-freebsd-arm) | 16.3 MiB | `other` |
+| [tgpt-freebsd-arm-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-freebsd-arm-softfloat) | 16.4 MiB | `other` |
+| [tgpt-freebsd-arm64](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-freebsd-arm64) | 15.7 MiB | `other` |
+| [tgpt-freebsd-i386](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-freebsd-i386) | 15.8 MiB | `other` |
+| [tgpt-freebsd-i386-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-freebsd-i386-softfloat) | 15.8 MiB | `other` |
+| [tgpt-i386-softfloat.exe](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-i386-softfloat.exe) | 16.6 MiB | `other` |
+| [tgpt-i386.exe](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-i386.exe) | 16.6 MiB | `other` |
+| [tgpt-linux-amd64](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-linux-amd64) | 17.1 MiB | `native/linux/x64` |
+| [tgpt-linux-arm](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-linux-arm) | 16.6 MiB | `native/linux/arm` |
+| [tgpt-linux-arm-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-linux-arm-softfloat) | 16.6 MiB | `native/linux/arm` |
+| [tgpt-linux-arm64](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-linux-arm64) | 16.0 MiB | `native/linux/arm64` |
+| [tgpt-linux-i386](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-linux-i386) | 16.2 MiB | `native/linux/x86` |
+| [tgpt-linux-i386-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-linux-i386-softfloat) | 16.2 MiB | `native/linux/x86` |
+| [tgpt-mac-amd64](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-mac-amd64) | 17.6 MiB | `other` |
+| [tgpt-mac-arm64](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-mac-arm64) | 16.5 MiB | `other` |
+| [tgpt-netbsd-amd64](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-netbsd-amd64) | 16.9 MiB | `other` |
+| [tgpt-netbsd-arm](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-netbsd-arm) | 16.4 MiB | `other` |
+| [tgpt-netbsd-arm-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-netbsd-arm-softfloat) | 16.4 MiB | `other` |
+| [tgpt-netbsd-arm64](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-netbsd-arm64) | 15.8 MiB | `other` |
+| [tgpt-netbsd-i386](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-netbsd-i386) | 15.9 MiB | `other` |
+| [tgpt-netbsd-i386-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-netbsd-i386-softfloat) | 15.9 MiB | `other` |
+| [tgpt-openbsd-amd64](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-openbsd-amd64) | 17.0 MiB | `other` |
+| [tgpt-openbsd-arm](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-openbsd-arm) | 16.4 MiB | `other` |
+| [tgpt-openbsd-arm-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-openbsd-arm-softfloat) | 16.5 MiB | `other` |
+| [tgpt-openbsd-arm64](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-openbsd-arm64) | 15.8 MiB | `other` |
+| [tgpt-openbsd-i386](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-openbsd-i386) | 15.9 MiB | `other` |
+| [tgpt-openbsd-i386-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-openbsd-i386-softfloat) | 16.0 MiB | `other` |
 
 ## Improve this data
 
@@ -108,4 +108,4 @@ Install metadata for tgpt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:42:51Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:36:16Z._
