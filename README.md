@@ -14,11 +14,11 @@ x install tgpt
 
 ## Code insight
 
-Total: **17,120** lines of code across **102** files in the top 5 languages.
+Total: **17,581** lines of code across **104** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 16,873 | 509 | 2,432 | 97 |
+| Go | 17,334 | 530 | 2,460 | 99 |
 | PowerShell | 96 | 29 | 19 | 1 |
 | Sh | 51 | 7 | 4 | 1 |
 | Bash | 47 | 8 | 14 | 1 |
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 89 · **Merged PRs**: 177 · **Open PRs**: 1 · **Closed issues**: 355 · **Open issues**: 1 · **Commits**: 707
+- **Releases**: 89 · **Merged PRs**: 178 · **Open PRs**: 0 · **Closed issues**: 355 · **Open issues**: 1 · **Commits**: 709
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 23 | 1 | 0 | 0 | 29 |
-| last60d | 2026-10-13 | 2 | 47 | 1 | 1 | 0 | 58 |
-| 90d | 2026-09-13 | 3 | 56 | 1 | 5 | 0 | 74 |
-| last180d | 2026-06-15 | 6 | 101 | 1 | 25 | 0 | 154 |
-| 360d | 2025-12-17 | 7 | 106 | 1 | 38 | 0 | 165 |
-| last720d | 2024-12-22 | 17 | 127 | 1 | 90 | 0 | 284 |
+| 30d | 2026-11-13 | 1 | 22 | 0 | 0 | 0 | 20 |
+| last60d | 2026-10-14 | 2 | 47 | 0 | 1 | 0 | 55 |
+| 90d | 2026-09-14 | 3 | 55 | 0 | 4 | 0 | 69 |
+| last180d | 2026-06-16 | 6 | 102 | 0 | 25 | 0 | 156 |
+| 360d | 2025-12-18 | 7 | 107 | 0 | 38 | 0 | 167 |
+| last720d | 2024-12-23 | 17 | 128 | 0 | 90 | 0 | 286 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for tgpt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:53:37Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T13:40:41Z._
