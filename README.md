@@ -14,11 +14,11 @@ x install tgpt
 
 ## Code insight
 
-Total: **17,654** lines of code across **104** files in the top 5 languages.
+Total: **18,136** lines of code across **104** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 17,407 | 532 | 2,466 | 99 |
+| Go | 17,889 | 578 | 2,527 | 99 |
 | PowerShell | 96 | 29 | 19 | 1 |
 | Sh | 51 | 7 | 4 | 1 |
 | Bash | 47 | 8 | 14 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.17.0` (2026-12-06)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 3,312 · **Forks**: 374 · **Open issues**: 356 · **Contributors**: 64
+- **Stars**: 3,313 · **Forks**: 375 · **Open issues**: 356 · **Contributors**: 64
 
 ## Totals (cumulative)
 
-- **Releases**: 89 · **Merged PRs**: 180 · **Open PRs**: 0 · **Closed issues**: 355 · **Open issues**: 1 · **Commits**: 711
+- **Releases**: 89 · **Merged PRs**: 183 · **Open PRs**: 0 · **Closed issues**: 355 · **Open issues**: 1 · **Commits**: 716
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 23 | 0 | 0 | 0 | 22 |
-| last60d | 2026-10-15 | 2 | 49 | 0 | 1 | 0 | 57 |
-| 90d | 2026-09-15 | 3 | 57 | 0 | 4 | 0 | 71 |
-| last180d | 2026-06-17 | 6 | 104 | 0 | 25 | 0 | 158 |
-| 360d | 2025-12-19 | 7 | 109 | 0 | 38 | 0 | 169 |
-| last720d | 2024-12-24 | 17 | 130 | 0 | 90 | 0 | 288 |
+| 30d | 2026-11-15 | 1 | 25 | 0 | 0 | 0 | 26 |
+| last60d | 2026-10-16 | 2 | 52 | 0 | 0 | 0 | 61 |
+| 90d | 2026-09-16 | 3 | 59 | 0 | 4 | 0 | 75 |
+| last180d | 2026-06-18 | 6 | 107 | 0 | 25 | 0 | 162 |
+| 360d | 2025-12-20 | 7 | 112 | 0 | 38 | 0 | 173 |
+| last720d | 2024-12-25 | 17 | 133 | 0 | 90 | 0 | 293 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for tgpt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:25:55Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:41:38Z._
