@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,313 · **Forks**: 375 · **Open issues**: 356 · **Contributors**: 64
+- **Stars**: 3,313 · **Forks**: 376 · **Open issues**: 356 · **Contributors**: 65
 
 ## Totals (cumulative)
 
-- **Releases**: 89 · **Merged PRs**: 183 · **Open PRs**: 0 · **Closed issues**: 355 · **Open issues**: 1 · **Commits**: 716
+- **Releases**: 89 · **Merged PRs**: 184 · **Open PRs**: 0 · **Closed issues**: 355 · **Open issues**: 1 · **Commits**: 716
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 23 | 0 | 0 | 0 | 26 |
-| last60d | 2026-10-17 | 2 | 52 | 0 | 0 | 0 | 61 |
-| 90d | 2026-09-17 | 3 | 59 | 0 | 4 | 0 | 75 |
-| last180d | 2026-06-19 | 6 | 107 | 0 | 25 | 0 | 162 |
-| 360d | 2025-12-21 | 7 | 112 | 0 | 38 | 0 | 173 |
-| last720d | 2024-12-26 | 17 | 133 | 0 | 90 | 0 | 293 |
+| 30d | 2026-11-17 | 1 | 24 | 0 | 0 | 0 | 27 |
+| last60d | 2026-10-18 | 2 | 52 | 0 | 0 | 0 | 62 |
+| 90d | 2026-09-18 | 3 | 60 | 0 | 4 | 0 | 76 |
+| last180d | 2026-06-20 | 6 | 108 | 0 | 25 | 0 | 163 |
+| 360d | 2025-12-22 | 7 | 113 | 0 | 38 | 0 | 174 |
+| last720d | 2024-12-27 | 17 | 134 | 0 | 90 | 0 | 293 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for tgpt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:49:52Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:36:53Z._
