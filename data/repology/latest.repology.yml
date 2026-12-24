@@ -1,15 +1,3 @@
-- repo: aur
-  srcname: tgpt-git
-  binname: tgpt-git
-  visiblename: tgpt-git
-  version: 1.6.0.r1.gc26ffef
-  origversion: 1.6.0.r1.gc26ffef-2
-  status: rolling
-  summary: ChatGPT in terminal without needing API keys
-  maintainers:
-    - aandrew@aur
-  licenses:
-    - GPL-3.0
 - repo: alt_p11
   srcname: tgpt
   binnames:
@@ -53,6 +41,18 @@
   summary: AI Chatbots in terminal without needing API keys
   licenses:
     - GPL-3.0-or-later
+- repo: aur
+  srcname: tgpt-git
+  binname: tgpt-git
+  visiblename: tgpt-git
+  version: 1.6.0.r1.gc26ffef
+  origversion: 1.6.0.r1.gc26ffef-2
+  status: rolling
+  summary: ChatGPT in terminal without needing API keys
+  maintainers:
+    - aandrew@aur
+  licenses:
+    - GPL-3.0
 - repo: chocolatey
   binname: tgpt
   visiblename: tgpt
@@ -188,9 +188,9 @@
 - repo: nix_unstable
   srcname: tgpt
   visiblename: tgpt
-  version: 2.16.0
+  version: 2.17.0
   origversion: null
-  status: outdated
+  status: newest
   summary: ChatGPT in terminal without needing API keys
   maintainers:
     - mail@fabian-affolter.ch
@@ -224,3 +224,15 @@
   summary: AI Chatbots in terminal without needing API keys
   maintainers:
     - termux@github
+- repo: vaur
+  srcname: tgpt-git
+  binname: tgpt-git
+  visiblename: tgpt-git
+  version: 1.6.0.r1.gc26ffef
+  origversion: 1.6.0.r1.gc26ffef-2
+  status: rolling
+  summary: ChatGPT in terminal without needing API keys
+  maintainers:
+    - aandrew@aur
+  licenses:
+    - GPL-3.0
