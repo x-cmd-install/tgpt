@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,318 · **Forks**: 379 · **Open issues**: 356 · **Contributors**: 67
+- **Stars**: 3,319 · **Forks**: 379 · **Open issues**: 356 · **Contributors**: 67
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 22 | 1 | 0 | 0 | 29 |
-| last60d | 2026-10-24 | 2 | 52 | 1 | 0 | 0 | 66 |
-| 90d | 2026-09-24 | 2 | 59 | 1 | 3 | 0 | 76 |
-| last180d | 2026-06-26 | 6 | 110 | 1 | 25 | 0 | 168 |
-| 360d | 2025-12-28 | 7 | 115 | 1 | 38 | 0 | 179 |
-| last720d | 2025-01-02 | 17 | 136 | 1 | 90 | 0 | 298 |
+| 30d | 2026-11-24 | 1 | 22 | 1 | 0 | 0 | 29 |
+| last60d | 2026-10-25 | 2 | 52 | 1 | 0 | 0 | 66 |
+| 90d | 2026-09-25 | 2 | 59 | 1 | 3 | 0 | 76 |
+| last180d | 2026-06-27 | 6 | 110 | 1 | 25 | 0 | 168 |
+| 360d | 2025-12-29 | 7 | 115 | 1 | 38 | 0 | 179 |
+| last720d | 2025-01-03 | 17 | 136 | 1 | 90 | 0 | 298 |
 
 ## Release assets
 
@@ -99,6 +99,16 @@ Lowest-scoring checks:
 | [tgpt-openbsd-i386](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-openbsd-i386) | 15.9 MiB | `other` |
 | [tgpt-openbsd-i386-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-openbsd-i386-softfloat) | 16.0 MiB | `other` |
 
+## Distribution status
+
+Reported by **22** distros on [repology.org](https://repology.org/project/tgpt). **5** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `2.15.0` | ⚠️ outdated |
+| Homebrew | `2.17.0` | ✅ latest |
+| Nix unstable | `2.17.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for tgpt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tgpt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -108,4 +118,4 @@ Install metadata for tgpt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:09:10Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:11:01Z._

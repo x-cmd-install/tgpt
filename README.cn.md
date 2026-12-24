@@ -47,7 +47,7 @@ x install tgpt
 
 ## 流行度
 
-- **Star**: 3,318 · **Fork**: 379 · **开放 issue**: 356 · **贡献者**: 67
+- **Star**: 3,319 · **Fork**: 379 · **开放 issue**: 356 · **贡献者**: 67
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install tgpt
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 22 | 1 | 0 | 0 | 29 |
-| last60d | 2026-10-24 | 2 | 52 | 1 | 0 | 0 | 66 |
-| 90d | 2026-09-24 | 2 | 59 | 1 | 3 | 0 | 76 |
-| last180d | 2026-06-26 | 6 | 110 | 1 | 25 | 0 | 168 |
-| 360d | 2025-12-28 | 7 | 115 | 1 | 38 | 0 | 179 |
-| last720d | 2025-01-02 | 17 | 136 | 1 | 90 | 0 | 298 |
+| 30d | 2026-11-24 | 1 | 22 | 1 | 0 | 0 | 29 |
+| last60d | 2026-10-25 | 2 | 52 | 1 | 0 | 0 | 66 |
+| 90d | 2026-09-25 | 2 | 59 | 1 | 3 | 0 | 76 |
+| last180d | 2026-06-27 | 6 | 110 | 1 | 25 | 0 | 168 |
+| 360d | 2025-12-29 | 7 | 115 | 1 | 38 | 0 | 179 |
+| last720d | 2025-01-03 | 17 | 136 | 1 | 90 | 0 | 298 |
 
 ## Release 资产
 
@@ -99,6 +99,16 @@ x install tgpt
 | [tgpt-openbsd-i386](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-openbsd-i386) | 15.9 MiB | `other` |
 | [tgpt-openbsd-i386-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-openbsd-i386-softfloat) | 16.0 MiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/tgpt) 上共有 **22** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**14** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `2.15.0` | ⚠️ outdated |
+| Homebrew | `2.17.0` | ✅ latest |
+| Nix unstable | `2.17.0` | ✅ latest |
+
 ## 改进这些数据
 
 tgpt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `tgpt` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -108,4 +118,4 @@ tgpt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:09:10Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:11:02Z._
