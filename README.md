@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,319 · **Forks**: 383 · **Open issues**: 357 · **Contributors**: 69
+- **Stars**: 3,320 · **Forks**: 384 · **Open issues**: 358 · **Contributors**: 69
 
 ## Totals (cumulative)
 
-- **Releases**: 89 · **Merged PRs**: 189 · **Open PRs**: 3 · **Closed issues**: 355 · **Open issues**: 2 · **Commits**: 728
+- **Releases**: 89 · **Merged PRs**: 189 · **Open PRs**: 3 · **Closed issues**: 355 · **Open issues**: 3 · **Commits**: 728
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 25 | 3 | 0 | 1 | 31 |
-| last60d | 2026-10-30 | 2 | 52 | 3 | 0 | 1 | 67 |
-| 90d | 2026-09-30 | 2 | 61 | 3 | 3 | 1 | 79 |
-| last180d | 2026-07-02 | 6 | 113 | 3 | 25 | 1 | 175 |
-| 360d | 2026-01-03 | 7 | 118 | 3 | 37 | 1 | 186 |
-| last720d | 2025-01-08 | 17 | 139 | 3 | 88 | 1 | 304 |
+| 30d | 2026-11-30 | 1 | 25 | 3 | 0 | 2 | 31 |
+| last60d | 2026-10-31 | 2 | 52 | 3 | 0 | 2 | 67 |
+| 90d | 2026-10-01 | 2 | 61 | 3 | 3 | 2 | 79 |
+| last180d | 2026-07-03 | 6 | 113 | 3 | 25 | 2 | 175 |
+| 360d | 2026-01-04 | 7 | 118 | 3 | 37 | 2 | 186 |
+| last720d | 2025-01-09 | 17 | 139 | 3 | 88 | 2 | 303 |
 
 ## Release assets
 
@@ -99,16 +99,6 @@ Lowest-scoring checks:
 | [tgpt-openbsd-i386](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-openbsd-i386) | 15.9 MiB | `other` |
 | [tgpt-openbsd-i386-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-openbsd-i386-softfloat) | 16.0 MiB | `other` |
 
-## Distribution status
-
-Reported by **22** distros on [repology.org](https://repology.org/project/tgpt). **5** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.15.0` | ⚠️ outdated |
-| Homebrew | `2.17.0` | ✅ latest |
-| Nix unstable | `2.17.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for tgpt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tgpt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -118,4 +108,4 @@ Install metadata for tgpt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:15:35Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:35:15Z._
