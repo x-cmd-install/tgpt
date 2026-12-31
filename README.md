@@ -26,7 +26,7 @@ Total: **20,165** lines of code across **111** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4 / 10**
+Overall score: **3.8 / 10**
 
 Lowest-scoring checks:
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,320 · **Forks**: 384 · **Open issues**: 358 · **Contributors**: 69
+- **Stars**: 3,319 · **Forks**: 384 · **Open issues**: 358 · **Contributors**: 69
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 25 | 3 | 0 | 2 | 31 |
-| last60d | 2026-10-31 | 2 | 52 | 3 | 0 | 2 | 67 |
-| 90d | 2026-10-01 | 2 | 61 | 3 | 3 | 2 | 79 |
-| last180d | 2026-07-03 | 6 | 113 | 3 | 25 | 2 | 175 |
-| 360d | 2026-01-04 | 7 | 118 | 3 | 37 | 2 | 186 |
-| last720d | 2025-01-09 | 17 | 139 | 3 | 88 | 2 | 303 |
+| 30d | 2026-12-01 | 1 | 24 | 3 | 0 | 2 | 31 |
+| last60d | 2026-11-01 | 2 | 52 | 3 | 0 | 2 | 67 |
+| 90d | 2026-10-02 | 2 | 61 | 3 | 2 | 2 | 79 |
+| last180d | 2026-07-04 | 6 | 113 | 3 | 24 | 2 | 175 |
+| 360d | 2026-01-05 | 7 | 118 | 3 | 37 | 2 | 186 |
+| last720d | 2025-01-10 | 17 | 139 | 3 | 88 | 2 | 303 |
 
 ## Release assets
 
@@ -108,4 +108,4 @@ Install metadata for tgpt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:35:15Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:29:33Z._
