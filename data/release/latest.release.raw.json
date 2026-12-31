@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 18324480,
       "digest": "sha256:8c1d592e8a2166e5c49afe3ee2768cce6110f19efd8a14373d24382c154ad653",
-      "download_count": 359,
+      "download_count": 372,
       "created_at": "2026-12-06T16:50:56Z",
       "updated_at": "2026-12-06T16:50:59Z",
       "browser_download_url": "https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-amd64.exe"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 16873472,
       "digest": "sha256:6bbbfda32cefe8474b3f021e4453189e5fb12b88e259d777b2feb164e8feb2bd",
-      "download_count": 42,
+      "download_count": 43,
       "created_at": "2026-12-06T16:50:56Z",
       "updated_at": "2026-12-06T16:50:59Z",
       "browser_download_url": "https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-arm64.exe"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 17645738,
       "digest": "sha256:4804c1e88c068637eb4cf40a48f6c1c5084c5cd2ce3ad9e21bcbc9e5a00f4b45",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-12-06T16:50:56Z",
       "updated_at": "2026-12-06T16:50:59Z",
       "browser_download_url": "https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-freebsd-amd64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 17105066,
       "digest": "sha256:60a9b7fa7c83ef9b408c313bf31096cbc1d378c98066deadb9ae5110f87ca6ce",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-06T16:50:56Z",
       "updated_at": "2026-12-06T16:50:58Z",
       "browser_download_url": "https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-freebsd-arm"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 16609450,
       "digest": "sha256:0310b19c72f3cab74128a33b14d92fe9ef0054e8cdc62539e9c48f6842a547ef",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-12-06T16:50:56Z",
       "updated_at": "2026-12-06T16:50:59Z",
       "browser_download_url": "https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-freebsd-i386-softfloat"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 17369600,
       "digest": "sha256:3dea5a02d2e87e95976033328fecda9e7a1f973bf74666c32238fbe1aeb18859",
-      "download_count": 60,
+      "download_count": 62,
       "created_at": "2026-12-06T16:50:56Z",
       "updated_at": "2026-12-06T16:50:59Z",
       "browser_download_url": "https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-i386.exe"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 17936544,
       "digest": "sha256:c87a5244b09aa3d6be3fb14af9ab8d565278d3a11743ebb7099c3260e1f785f3",
-      "download_count": 1304,
+      "download_count": 1338,
       "created_at": "2026-12-06T16:50:56Z",
       "updated_at": "2026-12-06T16:50:59Z",
       "browser_download_url": "https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-linux-amd64"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 17367200,
       "digest": "sha256:021724e585f894d9fa13b1e7113c54d2b6df41b2faf174531c0e99565675549a",
-      "download_count": 45,
+      "download_count": 46,
       "created_at": "2026-12-06T16:50:56Z",
       "updated_at": "2026-12-06T16:50:59Z",
       "browser_download_url": "https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-linux-arm"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 16777376,
       "digest": "sha256:50f8f43dc499bab70afedf2aca2e315d6e4563dac51c6b81f1d509fdc9c890ae",
-      "download_count": 268,
+      "download_count": 280,
       "created_at": "2026-12-06T16:50:56Z",
       "updated_at": "2026-12-06T16:50:58Z",
       "browser_download_url": "https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-linux-arm64"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 16949408,
       "digest": "sha256:4f3613fba1fe4f59c87d64e33a8128677e1d2d1ff7a38d2790371242629f3d30",
-      "download_count": 96,
+      "download_count": 103,
       "created_at": "2026-12-06T16:50:56Z",
       "updated_at": "2026-12-06T16:50:59Z",
       "browser_download_url": "https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-linux-i386"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 16580787,
       "digest": "sha256:1f1dd3d07b62b2869934228c8bcdb99a32705e2bfdd1365e4eec57692c58f69c",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-06T16:50:56Z",
       "updated_at": "2026-12-06T16:50:58Z",
       "browser_download_url": "https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-netbsd-arm64"
