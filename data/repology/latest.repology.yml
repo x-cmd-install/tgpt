@@ -1,3 +1,33 @@
+- repo: arch
+  subrepo: extra
+  srcname: tgpt
+  binname: tgpt
+  visiblename: tgpt
+  version: 2.17.0
+  origversion: 2.17.0-1
+  status: newest
+  summary: AI Chatbots in terminal without needing API keys
+  licenses:
+    - GPL-3.0-or-later
+- repo: aur
+  srcname: tgpt-git
+  binname: tgpt-git
+  visiblename: tgpt-git
+  version: 1.6.0.r1.gc26ffef
+  origversion: 1.6.0.r1.gc26ffef-2
+  status: rolling
+  summary: ChatGPT in terminal without needing API keys
+  maintainers:
+    - aandrew@aur
+  licenses:
+    - GPL-3.0
+- repo: chocolatey
+  binname: tgpt
+  visiblename: tgpt
+  version: 2.17.0
+  origversion: null
+  status: newest
+  summary: AI Chatbots in terminal for free
 - repo: alt_p11
   srcname: tgpt
   binnames:
@@ -30,36 +60,6 @@
     - GPL-3.0
   categories:
     - Development/Other
-- repo: arch
-  subrepo: extra
-  srcname: tgpt
-  binname: tgpt
-  visiblename: tgpt
-  version: 2.15.0
-  origversion: 2.15.0-1
-  status: outdated
-  summary: AI Chatbots in terminal without needing API keys
-  licenses:
-    - GPL-3.0-or-later
-- repo: aur
-  srcname: tgpt-git
-  binname: tgpt-git
-  visiblename: tgpt-git
-  version: 1.6.0.r1.gc26ffef
-  origversion: 1.6.0.r1.gc26ffef-2
-  status: rolling
-  summary: ChatGPT in terminal without needing API keys
-  maintainers:
-    - aandrew@aur
-  licenses:
-    - GPL-3.0
-- repo: chocolatey
-  binname: tgpt
-  visiblename: tgpt
-  version: 2.17.0
-  origversion: null
-  status: newest
-  summary: AI Chatbots in terminal for free
 - repo: freebsd
   srcname: www/tgpt
   binname: tgpt
@@ -102,8 +102,8 @@
   srcname: tgpt
   binname: tgpt
   visiblename: tgpt
-  version: 2.15.0
-  origversion: 2.15.0-1
+  version: 2.16.0
+  origversion: 2.16.0-1
   status: outdated
   summary: AI Chatbots in terminal without needing API keys
   licenses:
@@ -113,8 +113,8 @@
   srcname: tgpt
   binname: tgpt
   visiblename: tgpt
-  version: 2.15.0
-  origversion: 2.15.0-1
+  version: 2.16.0
+  origversion: 2.16.0-1
   status: outdated
   summary: AI Chatbots in terminal without needing API keys
   licenses:
