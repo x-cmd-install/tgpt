@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 23 | 2 | 0 | 2 | 32 |
-| last60d | 2026-11-02 | 2 | 53 | 2 | 0 | 2 | 68 |
-| 90d | 2026-10-03 | 2 | 61 | 2 | 2 | 2 | 80 |
-| last180d | 2026-07-05 | 6 | 114 | 2 | 24 | 2 | 176 |
-| 360d | 2026-01-06 | 7 | 119 | 2 | 37 | 2 | 187 |
-| last720d | 2025-01-11 | 17 | 139 | 2 | 87 | 2 | 303 |
+| 30d | 2026-12-03 | 1 | 20 | 2 | 0 | 2 | 32 |
+| last60d | 2026-11-03 | 2 | 51 | 2 | 0 | 2 | 68 |
+| 90d | 2026-10-04 | 2 | 60 | 2 | 1 | 2 | 80 |
+| last180d | 2026-07-06 | 6 | 114 | 2 | 24 | 2 | 176 |
+| 360d | 2026-01-07 | 7 | 119 | 2 | 37 | 2 | 187 |
+| last720d | 2025-01-12 | 17 | 139 | 2 | 87 | 2 | 303 |
 
 ## Release assets
 
@@ -99,16 +99,6 @@ Lowest-scoring checks:
 | [tgpt-openbsd-i386](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-openbsd-i386) | 15.9 MiB | `other` |
 | [tgpt-openbsd-i386-softfloat](https://github.com/aandrew-me/tgpt/releases/download/v2.17.0/tgpt-openbsd-i386-softfloat) | 16.0 MiB | `other` |
 
-## Distribution status
-
-Reported by **22** distros on [repology.org](https://repology.org/project/tgpt). **6** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `2.17.0` | ✅ latest |
-| Homebrew | `2.17.0` | ✅ latest |
-| Nix unstable | `2.17.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for tgpt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tgpt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -118,4 +108,4 @@ Install metadata for tgpt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:59:18Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:27:25Z._
